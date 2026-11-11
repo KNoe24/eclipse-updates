@@ -1,8 +1,8 @@
-version: 1.0.2
+version: 1.0.3
 files:
-  - url: Eclipse Client Setup 1.0.2.exe
-    sha512: ArZayk0i4gDmOsqbmoNG+/JozgrqckOb7N8pMJbfJxIltJ+ZbDEqbrtFIB2r2UP2n3kB5+L6AQyieZQnw0FqVQ==
-    size: 87958479
-path: Eclipse Client Setup 1.0.2.exe
-sha512: ArZayk0i4gDmOsqbmoNG+/JozgrqckOb7N8pMJbfJxIltJ+ZbDEqbrtFIB2r2UP2n3kB5+L6AQyieZQnw0FqVQ==
-releaseDate: '2026-11-06T06:58:24.721Z'
+  - url: Eclipse Client Setup 1.0.3.exe
+    sha512: H/nuAV4o3Ucl0Aik+yo15JoPZa/LUqKWSRXoyeUaKbtKboXntUOS17QgViRCc93HRwKvgnOZQoh1acIZFhE9+A==
+    size: 88031519
+path: Eclipse Client Setup 1.0.3.exe
+sha512: H/nuAV4o3Ucl0Aik+yo15JoPZa/LUqKWSRXoyeUaKbtKboXntUOS17QgViRCc93HRwKvgnOZQoh1acIZFhE9+A==
+releaseDate: '2026-11-11T16:10:31.990Z'

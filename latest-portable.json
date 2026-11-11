@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "file": "Eclipse Client-1.0.2-portable.exe",
-  "sha512": "e36cc67134a2e62fec4fdd9a9dde912c8fae0b6257c303613199473a88362a91bcae597860df8397ee713c2916c18a4da0149f168687eb9439d41e5e10a986a8",
-  "size": 87730791,
-  "releaseDate": "2026-11-06T06:58:26.367Z"
+  "version": "1.0.3",
+  "file": "Eclipse Client-1.0.3-portable.exe",
+  "sha512": "c365890e23921148ec3236863fd059ae982f216d39dbe4166cbda59c38c1425110638c4ac2265a0b1e9d59ff51146b183a2b7a515a9aa8d3495bb0e89327357a",
+  "size": 87803785,
+  "releaseDate": "2026-11-11T16:10:33.529Z"
 }
